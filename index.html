@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Anniversary Rajat ❤️ From Damini</title>
+
+<style>
+body{
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(180deg,#ffc0cb,#ffe6f2,#fff0ff);
+  color:#5a005a;
+  text-align:center;
+  overflow-x:hidden;
+}
+section{
+  padding:60px 20px;
+  max-width:700px;
+  margin:auto;
+  opacity:0;
+  transform:translateY(40px);
+  transition:all 1s ease;
+}
+section.show{
+  opacity:1;
+  transform:translateY(0);
+}
+h1{font-size:32px;margin-bottom:10px}
+h2{font-size:24px;margin-top:0}
+p{font-size:18px;line-height:1.7}
+button{
+  margin-top:30px;
+  padding:14px 30px;
+  border:none;
+  border-radius:30px;
+  background:#ff69b4;
+  color:white;
+  font-size:18px;
+}
+.heart{
+  position:fixed;
+  top:-10px;
+  font-size:20px;
+  animation:fall 8s linear infinite;
+}
+@keyframes fall{
+  to{transform:translateY(110vh)}
+}
+</style>
+</head>
+
+<body>
+
+<section>
+<h1>Happy Anniversary Rajat ❤️</h1>
+<h2>With love from Damini</h2>
+<p>Thank you for loving me, supporting me, and standing beside me in every moment.</p>
+</section>
+
+<section>
+<h2>💌 From Damini to Rajat</h2>
+<p>Rajat, jab se tum meri life me aaye ho, meri duniya aur khoobsurat ho gayi hai.</p>
+<p>Tum sirf mere husband nahi, mere best friend, meri strength aur meri smile ka reason ho.</p>
+<p>Kabhi hasi, kabhi nok-jhonk, par tumhara saath hamesha mera confidence ban jata hai.</p>
+<p>You make ordinary days feel special, and tough days feel easy just by being there.</p>
+<p>Main har din thankful hoon ki tum mere ho ❤️</p>
+</section>
+
+<section>
+<h2>✨ Our Journey</h2>
+<p>Do strangers mile… ek kahani bani.</p>
+<p>Dosti hui… phir pyaar hua… phir zindagi ek ho gayi.</p>
+<p>Har saal tumhare saath main aur strong, aur happy feel karti hoon.</p>
+</section>
+
+<section>
+<h2>😂 Cute Truth</h2>
+<p>Tum kehte ho tum boss ho 😄</p>
+<p>Par sach me… boss main hoon 😂</p>
+<p>Phir bhi… tumhare bina meri life incomplete hai ❤️</p>
+</section>
+
+<section>
+<h2>💖 Thank You Rajat</h2>
+<p>Mujhe samajhne ke liye…</p>
+<p>Mujhe support karne ke liye…</p>
+<p>Mere har mood ko handle karne ke liye… 😄</p>
+<p>I love you more every single day.</p>
+</section>
+
+<section>
+<h2>🌸 Forever Wish</h2>
+<p>Rab kare humara pyaar har saal aur gehra ho.</p>
+<p>Har sapna saath poora ho.</p>
+<p>Har din tumhare saath anniversary jaisa lage.</p>
+<p>Happy Anniversary Rajat ❤️ Always yours, Damini.</p>
+<button onclick="alert('Forever Yours ❤️')">Forever Yours ❤️</button>
+</section>
+
+<script>
+const sections=document.querySelectorAll("section");
+window.addEventListener("scroll",()=>{
+  sections.forEach(sec=>{
+    const top=sec.getBoundingClientRect().top;
+    if(top<window.innerHeight-100){sec.classList.add("show");}
+  });
+});
+setInterval(()=>{
+  const h=document.createElement("div");
+  h.className="heart";
+  h.style.left=Math.random()*100+"vw";
+  h.innerHTML="💗";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),8000);
+},800);
+</script>
+
+</body>
+</html>
